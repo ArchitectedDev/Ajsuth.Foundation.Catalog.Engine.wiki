@@ -1,9 +1,9 @@
 ## Disabling This Feature
-In the desired environment configuration file, add or update the **CatalogFeatureEnablementPolicy**, setting the **StatusViews** property to **false**.
+In the desired environment configuration file, add or update the **CatalogFeatureEnablementPolicy**, setting the **MoveImageActions** property to **false**.
 
 ```javascript
 {
   "$type": "Ajsuth.Foundation.Catalog.Engine.Policies.CatalogFeatureEnablementPolicy, Ajsuth.Foundation.Catalog.Engine", 
-  "StatusViews": false
+  "MoveImageActions": false
 }
 ```
